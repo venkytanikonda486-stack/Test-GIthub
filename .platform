@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "MS-TICKET-SAMPLE-CASE"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "5c477b27-c821-41ef-8ab1-5006ac7c3afd"
+  }
+}
